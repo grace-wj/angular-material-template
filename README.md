@@ -42,6 +42,15 @@ Safari
 Opera
 
 
+## Development
+
+Install dependencies with `npm install`, then use the following npm scripts:
+
+- `npm start` — start the dev server (`ng serve`) on [http://localhost:4200](http://localhost:4200). The app reloads automatically when you change source files.
+- `npm run build` — build the project (`ng build`). Build artifacts are stored in the `dist/` directory.
+- `npm run lint` — lint the project (`ng lint`).
+- `npm test` — run the unit tests (`ng test`) via [Karma](https://karma-runner.github.io).
+
 ## Development server
 
 Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
