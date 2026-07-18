@@ -8,7 +8,7 @@ import { AuthInterceptor } from './interceptors/auth.interceptor';
 import { SpinnerInterceptor } from './interceptors/spinner.interceptor';
 import { AuthGuard } from './guards/auth.guard';
 import { throwIfAlreadyLoaded } from './guards/module-import.guard';
-import { GlobalErrorHandler } from './services/globar-error.handler';
+import { GlobalErrorHandler } from './services/global-error.handler';
 import { AdminGuard } from './guards/admin.guard';
 
 @NgModule({
